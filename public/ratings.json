@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-11",
-  "checked": "2026-11-11",
+  "updated": "2026-12-17",
+  "checked": "2026-12-17",
   "labs": [
     "Anthropic",
     "OpenAI",
@@ -10,6 +10,22 @@
   ],
   "optedIn": [],
   "updates": [
+    {
+      "date": "2026-12-17",
+      "title": "Evaluator contracts: OpenAI's embedded-assessment protocols added",
+      "text": "On 16 November 2026, OpenAI announced embedded-assessment pilots with Apollo Research, METR, Transluce and Goodfire and published the protocols governing them, alongside disclosures from Apollo Research and Transluce. Assessors now have a process to request extra access and additional staff, and the OpenAI Foundation Board's Safety and Security Committee receives unredacted reports and handles escalated disputes. On the evaluator tab, OpenAI's \"Access is public\" moves from C to B and \"Evaluators control what they publish\" moves from D to C, lifting its evaluator score from 42% to 50%. Conflict rules are still being developed (\"Not public\") and the underlying contracts aren't public. On 15 December, Anthropic published policy principles for 2027 legislation on embedded evaluators, noting its own current terms don't match every recommendation; its grades are unchanged. Staff-contract scores are unchanged.",
+      "scores": { "Anthropic": 43, "OpenAI": 46, "Google DeepMind": 4, "xAI / SpaceXSI": 0, "Meta": 0 },
+      "labs": ["OpenAI"],
+      "link": "#evaluators"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Stock plans checked for Alphabet, Meta and Anthropic's IPO",
+      "text": "Following the addition of Anthropic's stock plan in November, we checked the SEC-filed equity plans for the other two public labs and Anthropic's post-IPO plan. Meta's 2025 Equity Incentive Plan cancels all unexercised stock options (vested ones included) on a \"for Cause\" firing — where \"Cause\" includes deliberate violation of a company policy or wilful breach of any written agreement, decided by Meta as \"final and binding\", with no stated exception for criticism or protected disclosures — and lets Meta impose clawbacks without consent; its RSU agreement forfeits only unvested RSUs. Meta's \"Equity is never hostage\" moves from \"Not public\" to F (overall score stays 0%). Alphabet's 2021 Stock Plan and RSU agreement have no \"for Cause\" forfeiture clause and forfeit only unvested RSUs on leaving; Google DeepMind's entry now cites them and stays \"Not public\" because option and separation terms aren't public. Anthropic's 2026 Equity Incentive Plan (filed 10 Nov ahead of its IPO) keeps immediate forfeiture of vested options for reputation-harming \"Cause\" and stays a D. We also re-checked all five labs against the December 2026 FLI AI Safety Index, fixed a dead BBC/Yahoo link via the Wayback Machine, and noted that no OpenAI reply to the House Democrats' 29 October letter has been made public. Staff-contract scores are unchanged.",
+      "scores": { "Anthropic": 43, "OpenAI": 46, "Google DeepMind": 4, "xAI / SpaceXSI": 0, "Meta": 0 },
+      "labs": ["Anthropic", "Google DeepMind", "Meta"],
+      "link": "#meta-c3"
+    },
     {
       "date": "2026-11-13",
       "title": "Evaluator contracts: Transluce's published agreement with Anthropic, OpenAI and Google DeepMind added",
@@ -108,7 +124,7 @@
       "clause": "C3",
       "rating": "Partly",
       "met": [3],
-      "evidence": "A co-founder said vested equity was never tied to non-disparagement. Its RSP reporting policy prohibits retaliatory pay cuts and interference with earned benefits. Its stock plan, made public in its IPO filing on 26 Oct 2026, says anyone fired \"for Cause\" loses all their unexercised stock options and all their restricted stock units, vested ones included. \"Cause\" includes \"intentional material damage to the Company's business, property or reputation\", and the plan says the company decides this \"in good faith\" and its decision is \"final and binding\". The plan has no stated exception for criticism or protected disclosures. These sources don't establish protection against blocked equity sales for all criticism.",
+      "evidence": "A co-founder said vested equity was never tied to non-disparagement. Its RSP reporting policy prohibits retaliatory pay cuts and interference with earned benefits. Its 2021 Stock Plan, made public in its IPO filing on 26 Oct 2026, says anyone fired \"for Cause\" loses all their unexercised stock options and all their restricted stock units, vested ones included. Its 2026 Equity Incentive Plan, filed on 10 Nov 2026 ahead of its IPO, keeps immediate forfeiture of all outstanding stock options (including vested ones) upon notice of termination for Cause, while its 2026 RSU form forfeits unvested RSUs on leaving and the plan allows clawbacks. In both plans, \"Cause\" includes \"intentional material damage to the Company's business, property or reputation\" — and the 2026 plan also covers material breaches of agreements or written policies reasonably expected to harm reputation — decided by the company \"in good faith\" as \"final and binding\", with no stated exception for criticism or protected disclosures. These sources don't establish protection against blocked equity sales for all criticism.",
       "source": "Anthropic co-founder Sam McCandlish",
       "url": "https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed?commentId=ppZsFLzf8quBDwwRw",
       "date": "2024-07-04",
@@ -117,6 +133,11 @@
           "source": "Anthropic RSP reporting and anti-retaliation policy",
           "url": "https://www-cdn.anthropic.com/b7a5629e40b391b2adfb4cc8c0888ac9d6bfddf6/RSP%20Noncompliance%20Reporting%20and%20Anti-Retaliation%20Policy.pdf",
           "date": "2026-02"
+        },
+        {
+          "source": "Anthropic 2026 Equity Incentive Plan (amended IPO filing, Exhibit 10.2)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/exhibit102-sx1ax2.htm",
+          "date": "2026-11-10"
         },
         {
           "source": "Anthropic 2021 Stock Plan and award agreements (IPO filing, Exhibit 10.4)",
@@ -264,7 +285,7 @@
       "lab": "OpenAI",
       "clause": "C7",
       "rating": "Not public",
-      "evidence": "Contracts aren't public. The Register reported on 2 Oct 2026 that OpenAI had dismissed three staff, saying they mishandled sensitive company information. Some of it was allegedly shared with an outside AI evaluation group. OpenAI says the dismissals weren't about raising safety concerns. On 29 Oct 2026, 20 House Democrats wrote to OpenAI saying the three deny sharing confidential information, and asked what was shared and for a commitment not to fire whistleblowers.",
+      "evidence": "Contracts aren't public. The Register reported on 2 Oct 2026 that OpenAI had dismissed three staff, saying they mishandled sensitive company information. Some of it was allegedly shared with an outside AI evaluation group. OpenAI says the dismissals weren't about raising safety concerns. On 29 Oct 2026, 20 House Democrats wrote to OpenAI saying the three deny sharing confidential information, and asked what was shared and for a commitment not to fire whistleblowers by 13 Nov 2026. As of 17 Dec 2026, no reply from OpenAI has been made public.",
       "source": "The Register",
       "url": "https://www.theregister.com/ai-and-ml/2026/10/02/openai-shows-three-staff-the-door-over-alleged-information-misuse/5300820",
       "date": "2026-10-02",
@@ -305,8 +326,8 @@
           "date": "2026-10-21"
         },
         {
-          "source": "BBC (republished on Yahoo News)",
-          "url": "https://www.yahoo.com/news/us/articles/google-experiences-resignation-backlash-over-154646801.html",
+          "source": "BBC (republished on Yahoo News, archived)",
+          "url": "https://web.archive.org/web/20261107133410/https://www.yahoo.com/news/us/articles/google-experiences-resignation-backlash-over-154646801.html",
           "date": "2026-10-21"
         },
         {
@@ -315,6 +336,28 @@
           "date": "2026-07"
         }
       ]
+    },
+    {
+      "lab": "Google DeepMind",
+      "clause": "C3",
+      "rating": "Not public",
+      "evidence": "Alphabet's Amended and Restated 2021 Stock Plan and its Form of Restricted Stock Unit Agreement (both incorporated into its 2025 Form 10-K) contain no \"for Cause\" equity-forfeiture clause and forfeit only unvested RSUs when someone leaves. Its Clawback Policy applies only to executive officers after an accounting restatement. It stays \"Not public\" because option agreements and standard employment or separation terms aren't public, and the plan doesn't state a protection against pay cuts or equity restrictions for speaking up.",
+      "source": "Alphabet Inc. Amended and Restated 2021 Stock Plan (SEC Exhibit 10.01)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312522167375/d294315dex1001.htm",
+      "date": "2022-06-03",
+      "additionalSources": [
+        {
+          "source": "Alphabet Form of Restricted Stock Unit Agreement (SEC Exhibit 10.01)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000053/googexhibit1001q12024.htm",
+          "date": "2024-04-26"
+        },
+        {
+          "source": "Alphabet Inc. Clawback Policy (SEC Exhibit 97.01)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/googexhibit9701q42023.htm",
+          "date": "2024-01-31"
+        }
+      ],
+      "fromLab": true
     },
     {
       "lab": "Google DeepMind",
@@ -336,10 +379,17 @@
       "lab": "Google DeepMind",
       "clause": "C5",
       "rating": "Falls short",
-      "evidence": "FLI's July 2026 review, using evidence up to 3 June, found no public whistleblowing policy. Google's Code of Conduct describes reporting channels and protection from retaliation.",
-      "source": "FLI AI Safety Index, Summer 2026 (p. 88)",
-      "url": "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf#page=89",
-      "date": "2026-07"
+      "evidence": "FLI's December 2026 review (like its July 2026 review) found no public-facing whistleblowing policy. Google's Code of Conduct describes reporting channels and protection from retaliation.",
+      "source": "FLI AI Safety Index, Winter 2026 (Whistleblowing Policy Transparency)",
+      "url": "https://futureoflife.org/wp-content/uploads/2026/12/Indicator-Whistleblowing_Policy_Transparency-w26.pdf",
+      "date": "2026-12",
+      "additionalSources": [
+        {
+          "source": "FLI AI Safety Index, Summer 2026 (p. 88)",
+          "url": "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf#page=89",
+          "date": "2026-07"
+        }
+      ]
     },
     {
       "lab": "Google DeepMind",
@@ -347,8 +397,8 @@
       "rating": "Partly",
       "met": [2],
       "evidence": "Google says it has dedicated channels to raise concerns and anti-retaliation policies. Staff told the BBC people fear retaliation. Former research engineer Sofia Liguori told openDemocracy that an employee's attempts to raise the non-disparagement clause through internal channels led to no change. Andreas Kirsch has said he raised it in a formal protected disclosure in September 2026 and nothing changed, IBTimes UK reported.",
-      "source": "BBC (republished on Yahoo News)",
-      "url": "https://www.yahoo.com/news/us/articles/google-experiences-resignation-backlash-over-154646801.html",
+      "source": "BBC (republished on Yahoo News, archived)",
+      "url": "https://web.archive.org/web/20261107133410/https://www.yahoo.com/news/us/articles/google-experiences-resignation-backlash-over-154646801.html",
       "date": "2026-10-21",
       "additionalSources": [
         {
@@ -367,11 +417,16 @@
       "lab": "xAI / SpaceXSI",
       "clause": "C5",
       "rating": "Falls short",
-      "evidence": "xAI now calls itself SpaceXSI (SpaceX Super Intelligence LLC); its terms of service, last updated on 27 October 2026, use that name. In July 2026, The Midas Project reported no public whistleblowing policy. It reported that xAI's June framework revision removed earlier language on whistleblower protections and anonymous reporting. The December 2025 framework contained those commitments.",
+      "evidence": "xAI now calls itself SpaceXSI (SpaceX Super Intelligence LLC); its terms of service, last updated on 27 October 2026, use that name. In July 2026, The Midas Project reported no public whistleblowing policy and noted that xAI's June framework revision removed earlier language on whistleblower protections and anonymous reporting from its December 2025 framework. FLI's December 2026 review also found no public-facing whistleblowing policy.",
       "source": "The Midas Project Watchtower",
       "url": "https://www.themidasproject.com/watchtower/xai-07112026",
       "date": "2026-07-11",
       "additionalSources": [
+        {
+          "source": "FLI AI Safety Index, Winter 2026 (Whistleblowing Policy Transparency)",
+          "url": "https://futureoflife.org/wp-content/uploads/2026/12/Indicator-Whistleblowing_Policy_Transparency-w26.pdf",
+          "date": "2026-12"
+        },
         {
           "source": "SpaceXSI Terms of Service",
           "url": "https://x.ai/legal/terms-of-service",
@@ -395,17 +450,39 @@
     },
     {
       "lab": "Meta",
+      "clause": "C3",
+      "rating": "Falls short",
+      "evidence": "Under Meta's 2025 Equity Incentive Plan (incorporated into its 2025 Form 10-K), anyone terminated \"for Cause\" loses all their unexercised stock options on their termination date, vested ones included. \"Cause\" includes deliberate violation of a company policy, wilful misconduct reasonably expected to result in material injury to Meta, or wilful breach of any written agreement or covenant with the company; Meta decides Cause \"in good faith\" and its decision is \"final and binding\", with no stated exception for criticism or protected disclosures. The plan also lets the board or compensation committee retroactively impose clawbacks on awards without the holder's consent. Meta's standard RSU award agreement forfeits only unvested RSUs on leaving, and its employment and separation contracts aren't public.",
+      "source": "Meta Platforms 2025 Equity Incentive Plan (SEC Exhibit 10.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025036791/meta06302025-ex101.htm",
+      "date": "2025-07-31",
+      "additionalSources": [
+        {
+          "source": "Meta 2025 Equity Incentive Plan Forms of Award Agreements (SEC Exhibit 10.2)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025036791/meta06302025-ex102.htm",
+          "date": "2025-07-31"
+        }
+      ],
+      "fromLab": true
+    },
+    {
+      "lab": "Meta",
       "clause": "C5",
       "rating": "Falls short",
-      "evidence": "FLI's July 2026 review, using evidence up to 3 June, found Meta's full whistleblowing policy was not public. Its October framework says a policy exists and further AI reporting procedures are being developed; it does not publish the full policy.",
-      "source": "FLI AI Safety Index, Summer 2026 (p. 88)",
-      "url": "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf#page=89",
-      "date": "2026-07",
+      "evidence": "FLI's December 2026 review (like its July 2026 review) found that Meta's Code of Conduct references a Whistleblower and Complaint Policy that isn't linked or publicly retrievable. Meta's October 2026 framework says a policy exists and further AI reporting procedures are being developed; it does not publish the full policy.",
+      "source": "FLI AI Safety Index, Winter 2026 (Whistleblowing Policy Transparency)",
+      "url": "https://futureoflife.org/wp-content/uploads/2026/12/Indicator-Whistleblowing_Policy_Transparency-w26.pdf",
+      "date": "2026-12",
       "additionalSources": [
         {
           "source": "Meta Superintelligence Scaling Framework v2.1 (section 2.3.1)",
           "url": "https://research.meta.ai/static/meta-superintelligence-scaling-framework#page=12",
           "date": "2026-10"
+        },
+        {
+          "source": "FLI AI Safety Index, Summer 2026 (p. 88)",
+          "url": "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf#page=89",
+          "date": "2026-07"
         }
       ]
     }

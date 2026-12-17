@@ -5,9 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://labcanary.com/feeds/meta.xml"/>
   <link rel="alternate" type="text/html" href="https://labcanary.com/"/>
   <id>https://labcanary.com/feeds/meta.xml</id>
-  <updated>2026-11-11T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>Jonathan Hind</name></author>
   <rights>Text and data: CC BY 4.0</rights>
+  <entry>
+    <title>Stock plans checked for Alphabet, Meta and Anthropic's IPO</title>
+    <link rel="alternate" type="text/html" href="https://labcanary.com/#meta-c3"/>
+    <id>tag:labcanary.com,2026-12-17:stock-plans-checked-for-alphabet-meta-and-anthropic-s-ipo</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Anthropic"/>
+    <category term="Google DeepMind"/>
+    <category term="Meta"/>
+    <summary>Following the addition of Anthropic's stock plan in November, we checked the SEC-filed equity plans for the other two public labs and Anthropic's post-IPO plan. Meta's 2025 Equity Incentive Plan cancels all unexercised stock options (vested ones included) on a &quot;for Cause&quot; firing — where &quot;Cause&quot; includes deliberate violation of a company policy or wilful breach of any written agreement, decided by Meta as &quot;final and binding&quot;, with no stated exception for criticism or protected disclosures — and lets Meta impose clawbacks without consent; its RSU agreement forfeits only unvested RSUs. Meta's &quot;Equity is never hostage&quot; moves from &quot;Not public&quot; to F (overall score stays 0%). Alphabet's 2021 Stock Plan and RSU agreement have no &quot;for Cause&quot; forfeiture clause and forfeit only unvested RSUs on leaving; Google DeepMind's entry now cites them and stays &quot;Not public&quot; because option and separation terms aren't public. Anthropic's 2026 Equity Incentive Plan (filed 10 Nov ahead of its IPO) keeps immediate forfeiture of vested options for reputation-harming &quot;Cause&quot; and stays a D. We also re-checked all five labs against the December 2026 FLI AI Safety Index, fixed a dead BBC/Yahoo link via the Wayback Machine, and noted that no OpenAI reply to the House Democrats' 29 October letter has been made public. Staff-contract scores are unchanged.</summary>
+  </entry>
   <entry>
     <title>Grades now run from A to F</title>
     <link rel="alternate" type="text/html" href="https://labcanary.com/#scorecard"/>

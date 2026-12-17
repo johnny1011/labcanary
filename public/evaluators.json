@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-13",
-  "checked": "2026-11-07",
+  "updated": "2026-12-17",
+  "checked": "2026-12-17",
   "basedOn": {
     "source": "Jacob Charnock (GovAI): Third-party AI evaluation contracts should be published",
     "url": "https://www.governance.ai/analysis/third-party-ai-evaluation-contracts-should-be-published",
@@ -182,11 +182,26 @@
       "clause": "E1",
       "rating": "Partly",
       "met": [2, 3, 4],
-      "evidence": "OpenAI describes the kinds of outside assessment it uses (independent evaluations, methodology reviews and expert probing) and names assessors including METR, SecureBio, Apollo Research and Irregular. For its Hugging Face incident review, METR published the agreed scope and what was out of scope. In Transluce's August 2026 mental health study, the published agreement says which behaviours were checked and Transluce's report lists the OpenAI models tested. Scope isn't published for each evaluation as a rule.",
-      "source": "OpenAI: Strengthening safety with external testing",
-      "url": "https://openai.com/index/strengthening-safety-with-external-testing",
-      "date": "2025-11-19",
+      "evidence": "OpenAI describes the kinds of outside assessment it uses (independent evaluations, methodology reviews and expert probing) and names assessors including METR, SecureBio, Apollo Research, Transluce, Goodfire and Irregular. On 16 Nov 2026 it published the focus of four embedded pilot assessments: Apollo Research on four subversion claims, METR on misaligned behaviour in its largest frontier reinforcement-learning run (noting this is narrower than METR's broader proposal) plus a planned monitor assessment, Transluce on post-training alignment evaluations, and Goodfire on training-run interpretability. For its Hugging Face incident review, METR published the agreed scope and what was out of scope. In Transluce's August 2026 mental health study, the published agreement says which behaviours were checked and Transluce's report lists the OpenAI models tested. Scope isn't published for every outside evaluation as a rule.",
+      "source": "OpenAI: Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "date": "2026-11-16",
       "additionalSources": [
+        {
+          "source": "Apollo Research: A Pilot Towards Embedded Evaluations",
+          "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "Transluce: Announcing an Embedded Assessment Pilot with OpenAI",
+          "url": "https://transluce.org/embedded-assessment-pilot-with-openai",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "OpenAI: Strengthening safety with external testing",
+          "url": "https://openai.com/index/strengthening-safety-with-external-testing",
+          "date": "2025-11-19"
+        },
         {
           "source": "METR: OpenAI Hugging Face incident investigation",
           "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation",
@@ -204,12 +219,27 @@
       "lab": "OpenAI",
       "clause": "E2",
       "rating": "Partly",
-      "met": [1, 4],
-      "evidence": "OpenAI says assessors have had early checkpoints, models with fewer safeguards and, for some, direct chain-of-thought access, with public or production models as the default. METR's Hugging Face review spelled out its access: six days on site and over a thousand transcripts, but no direct access to OpenAI's systems. There are no published terms on when more access can be requested or refused.",
-      "source": "OpenAI: Strengthening safety with external testing",
-      "url": "https://openai.com/index/strengthening-safety-with-external-testing",
-      "date": "2025-11-19",
+      "met": [1, 2, 4],
+      "evidence": "For its Nov 2026 embedded pilots, OpenAI says assessors work on site on OpenAI hardware with access to selected public and unreleased models, checkpoints, source code, training and evaluation data, raw chains of thought, monitoring systems and authorised staff. OpenAI says it has a process for addressing additional access needs and letting assessors request additional staff, which Apollo Research and Transluce both confirm. Both also say they can report publicly what access they asked for and what was withheld or declined, as METR did in its Hugging Face review. It's \"Partly\" because OpenAI's own post doesn't set out when it can refuse access, Transluce says OpenAI decides whether extra requests are granted (and notes its access isn't \"employee-like\"), and the contracts aren't public. Apollo says its pilot lets OpenAI withhold in-scope items for technical infeasibility, security risks or IP protection, with written reasons and not merely because information is unfavourable, though evaluators don't get general internal Slack channels by default.",
+      "source": "OpenAI: Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "date": "2026-11-16",
       "additionalSources": [
+        {
+          "source": "Apollo Research: A Pilot Towards Embedded Evaluations",
+          "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "Transluce: Announcing an Embedded Assessment Pilot with OpenAI",
+          "url": "https://transluce.org/embedded-assessment-pilot-with-openai",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "OpenAI: Strengthening safety with external testing",
+          "url": "https://openai.com/index/strengthening-safety-with-external-testing",
+          "date": "2025-11-19"
+        },
         {
           "source": "METR: OpenAI Hugging Face incident investigation",
           "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation",
@@ -222,12 +252,27 @@
       "lab": "OpenAI",
       "clause": "E3",
       "rating": "Partly",
-      "met": [3],
-      "evidence": "Contract excerpts OpenAI published in Nov 2025 say assessors must get OpenAI's written approval before publishing, and OpenAI says it reviews for confidentiality and factual accuracy. In Oct 2026 OpenAI told Reuters it doesn't seek approval over full reports, redacts confidential information, and lets evaluators say when major redactions were made. For its Hugging Face review, METR said OpenAI could redact any non-public information and that it edited tone and emphasis after OpenAI's feedback. Newer contract wording for its safety assessors isn't public. In the agreement Transluce published for its August 2026 mental health study, Transluce had the final say on publishing its evaluation findings, and OpenAI could block the validation results only on listed grounds, not for poor performance. METR says its contract wording lets it disclose any publishing limits or redaction steps it's under, though not all its past work meets that bar, and that it's starting to add terms for taking findings to a lab's board. It doesn't name the labs.",
-      "source": "OpenAI: Strengthening safety with external testing",
-      "url": "https://openai.com/index/strengthening-safety-with-external-testing",
-      "date": "2025-11-19",
+      "met": [3, 4],
+      "evidence": "Under OpenAI's Nov 2026 embedded-assessment protocols, assessors maintain editorial independence in publishing, can say when redactions or declined attestations affected their conclusions, and have a route to the board: the OpenAI Foundation Board's Safety and Security Committee receives complete, unredacted reports, can speak privately with assessors, and handles escalated disputes. It's \"Partly\" because OpenAI keeps the right to redact confidential or non-public information and sensitive IP (including evidence supporting findings), requires OpenAI's formal attestation before publishing claims from staff discussions, bars Transluce from publishing results on internal-only models, and can request responsible-disclosure delays. Newer contract wording for safety assessors isn't public; contract excerpts OpenAI published in Nov 2025 required OpenAI's written approval before publishing. For its Aug 2026 Hugging Face review, METR said OpenAI could redact any non-public information and that it edited tone and emphasis after OpenAI's feedback. In Transluce's Aug 2026 mental health agreement, Transluce had the final say on publishing its findings and OpenAI could block validation results only on listed grounds, not for poor performance.",
+      "source": "OpenAI: Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "date": "2026-11-16",
       "additionalSources": [
+        {
+          "source": "Apollo Research: A Pilot Towards Embedded Evaluations",
+          "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "Transluce: Announcing an Embedded Assessment Pilot with OpenAI",
+          "url": "https://transluce.org/embedded-assessment-pilot-with-openai",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "OpenAI: Strengthening safety with external testing",
+          "url": "https://openai.com/index/strengthening-safety-with-external-testing",
+          "date": "2025-11-19"
+        },
         {
           "source": "METR: Our approach to working with AI companies",
           "url": "https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/",
@@ -256,11 +301,16 @@
       "clause": "E4",
       "rating": "Partly",
       "met": [1, 3],
-      "evidence": "OpenAI says it offers all outside assessors payment, as money, API credits or both, that some decline, and that no payment ever depends on the results. It hasn't published how fees are set. METR says it took no payment for its Hugging Face review, though OpenAI provided free API credits.",
+      "evidence": "OpenAI says it offers all outside assessors payment, as money, API credits or both, that some decline, and that no payment ever depends on the results. In its Nov 2026 embedded-assessments post it disclosed that Apollo Research and Goodfire accept payment (not contingent on results) while METR and Transluce do not, though they may accept compute or API credits. It still hasn't published how fees are set.",
       "source": "OpenAI: Strengthening safety with external testing",
       "url": "https://openai.com/index/strengthening-safety-with-external-testing",
       "date": "2025-11-19",
       "additionalSources": [
+        {
+          "source": "OpenAI: Our first phase of embedded assessments",
+          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+          "date": "2026-11-16"
+        },
         {
           "source": "METR: OpenAI Hugging Face incident investigation",
           "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation",
@@ -273,10 +323,22 @@
       "lab": "OpenAI",
       "clause": "E5",
       "rating": "Not public",
-      "evidence": "OpenAI's description of its outside assessments doesn't include conflict-of-interest rules for assessors. Some evaluators publish their own, such as METR's policy, but that isn't OpenAI's term.",
-      "source": "OpenAI: Strengthening safety with external testing",
-      "url": "https://openai.com/index/strengthening-safety-with-external-testing",
-      "date": "2025-11-19",
+      "evidence": "OpenAI's Nov 2026 embedded-assessments post says it is working with assessors to develop processes for conflict disclosures, recusal and brief cool-off periods before embedding at another lab, and Transluce notes OpenAI screens embedded staff for conflicts of interest. No conflict-of-interest rules are published yet. Some evaluators publish their own, such as METR's and Transluce's policies, but those aren't OpenAI's terms.",
+      "source": "OpenAI: Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "date": "2026-11-16",
+      "additionalSources": [
+        {
+          "source": "Transluce: Announcing an Embedded Assessment Pilot with OpenAI",
+          "url": "https://transluce.org/embedded-assessment-pilot-with-openai",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "OpenAI: Strengthening safety with external testing",
+          "url": "https://openai.com/index/strengthening-safety-with-external-testing",
+          "date": "2025-11-19"
+        }
+      ],
       "fromLab": true
     },
     {
@@ -284,11 +346,26 @@
       "clause": "E6",
       "rating": "Partly",
       "met": [2],
-      "evidence": "The agreement OpenAI signed with Transluce for its August 2026 mental health study, which Transluce published, runs until the study is finished. Either side can end it with seven business days' notice, and Transluce's right to publish survives if it's ended. It's \"Partly\" because nothing stops OpenAI ending it over the findings. OpenAI says its relationships with safety assessors are long-running but hasn't published their lengths or how renewal is decided.",
+      "evidence": "The agreement OpenAI signed with Transluce for its August 2026 mental health study, which Transluce published, runs until the study is finished; either side can end it with seven business days' notice, and Transluce's right to publish survives if it's ended. For its Nov 2026 embedded pilots, Apollo Research published a four-month length, Transluce published a six-week pilot (with an intended eight-week follow-on in early 2027), and OpenAI noted an earlier three-week monitor red-teaming exercise with METR. It's \"Partly\" because lengths aren't public for METR's alignment pilot, Goodfire or other safety assessors, nothing stops OpenAI ending or declining to renew an engagement over the findings, and renewal or ending terms for safety evaluators aren't public.",
       "source": "Transluce: template evaluation agreement (mental health study)",
       "url": "https://transluce.org/Transluce-Template-Mental-Health-Evaluation-Agreement.pdf",
       "date": "2026-08",
       "additionalSources": [
+        {
+          "source": "OpenAI: Our first phase of embedded assessments",
+          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "Apollo Research: A Pilot Towards Embedded Evaluations",
+          "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+          "date": "2026-11-16"
+        },
+        {
+          "source": "Transluce: Announcing an Embedded Assessment Pilot with OpenAI",
+          "url": "https://transluce.org/embedded-assessment-pilot-with-openai",
+          "date": "2026-11-16"
+        },
         {
           "source": "OpenAI: Strengthening safety with external testing",
           "url": "https://openai.com/index/strengthening-safety-with-external-testing",
